@@ -5,3 +5,7 @@ Working notes, kept roughly daily.
 ## 2025-12-18 21:43
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2025-12-19 21:23
+
+- Quick sanity check of the redirect chain, all one hop as intended.

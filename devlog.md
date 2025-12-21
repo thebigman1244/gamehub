@@ -13,3 +13,7 @@ Working notes, kept roughly daily.
 ## 2025-12-19 22:21
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2025-12-21 11:25
+
+- Quick sanity check of the redirect chain, all one hop as intended.

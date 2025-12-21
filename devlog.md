@@ -17,3 +17,7 @@ Working notes, kept roughly daily.
 ## 2025-12-21 11:25
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2025-12-21 12:10
+
+- Compared load times with the old CNAME setup, roughly the same.

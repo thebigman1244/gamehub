@@ -33,3 +33,7 @@ Working notes, kept roughly daily.
 ## 2025-12-22 13:04
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2025-12-22 13:54
+
+- Sketched an idea for rotating two characters instead of one.

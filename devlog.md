@@ -29,3 +29,7 @@ Working notes, kept roughly daily.
 ## 2025-12-22 12:09
 
 - Thought about trimming the README to match current behavior.
+
+## 2025-12-22 13:04
+
+- Notes on keeping the one-character paths from colliding going forward.

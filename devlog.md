@@ -25,3 +25,7 @@ Working notes, kept roughly daily.
 ## 2025-12-21 12:38
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2025-12-22 12:09
+
+- Thought about trimming the README to match current behavior.

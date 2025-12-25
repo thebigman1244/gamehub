@@ -53,3 +53,7 @@ Working notes, kept roughly daily.
 ## 2025-12-25 10:40
 
 - Played through a handful of the newer entries to check they load.
+
+## 2025-12-25 10:50
+
+- Re-tested the direct launch button after the last content update.

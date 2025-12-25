@@ -57,3 +57,7 @@ Working notes, kept roughly daily.
 ## 2025-12-25 10:50
 
 - Re-tested the direct launch button after the last content update.
+
+## 2025-12-25 11:52
+
+- Sketched an idea for rotating two characters instead of one.

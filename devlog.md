@@ -77,3 +77,7 @@ Working notes, kept roughly daily.
 ## 2025-12-28 13:58
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2025-12-28 14:17
+
+- Thought about trimming the README to match current behavior.

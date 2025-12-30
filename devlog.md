@@ -81,3 +81,7 @@ Working notes, kept roughly daily.
 ## 2025-12-28 14:17
 
 - Thought about trimming the README to match current behavior.
+
+## 2025-12-29 16:38
+
+- Reviewed the deployment config, no changes needed this week.

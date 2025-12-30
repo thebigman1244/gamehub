@@ -85,3 +85,7 @@ Working notes, kept roughly daily.
 ## 2025-12-29 16:38
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2025-12-30 15:21
+
+- Notes on keeping the one-character paths from colliding going forward.

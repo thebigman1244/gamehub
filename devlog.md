@@ -93,3 +93,7 @@ Working notes, kept roughly daily.
 ## 2025-12-30 16:47
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2025-12-30 17:59
+
+- Cleaned up leftover notes from the last testing round.

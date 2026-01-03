@@ -109,3 +109,7 @@ Working notes, kept roughly daily.
 ## 2026-01-02 16:59
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-01-02 17:53
+
+- Played through a handful of the newer entries to check they load.

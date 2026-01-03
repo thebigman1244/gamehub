@@ -113,3 +113,7 @@ Working notes, kept roughly daily.
 ## 2026-01-02 17:53
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-01-02 18:05
+
+- Logged a false alarm on the fallback page, was a caching thing.

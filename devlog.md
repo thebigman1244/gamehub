@@ -125,3 +125,7 @@ Working notes, kept roughly daily.
 ## 2026-01-04 10:00
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-01-04 10:20
+
+- Sketched an idea for rotating two characters instead of one.

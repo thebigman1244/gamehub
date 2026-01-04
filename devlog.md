@@ -117,3 +117,7 @@ Working notes, kept roughly daily.
 ## 2026-01-02 18:05
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-01-04 08:51
+
+- Noted a viewport quirk on smaller screens, parking it for now.

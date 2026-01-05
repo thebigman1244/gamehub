@@ -137,3 +137,7 @@ Working notes, kept roughly daily.
 ## 2026-01-05 11:49
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-01-05 12:25
+
+- Reviewed the deployment config, no changes needed this week.

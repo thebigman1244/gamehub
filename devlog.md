@@ -129,3 +129,7 @@ Working notes, kept roughly daily.
 ## 2026-01-04 10:20
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-01-05 11:23
+
+- Sketched an idea for rotating two characters instead of one.

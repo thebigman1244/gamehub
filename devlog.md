@@ -141,3 +141,7 @@ Working notes, kept roughly daily.
 ## 2026-01-05 12:25
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-01-06 21:05
+
+- Nothing major today, just verified the seed changes nothing at midnight.

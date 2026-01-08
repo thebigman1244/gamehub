@@ -149,3 +149,7 @@ Working notes, kept roughly daily.
 ## 2026-01-07 20:49
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-01-07 22:27
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

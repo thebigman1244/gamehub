@@ -181,3 +181,7 @@ Working notes, kept roughly daily.
 ## 2026-01-12 11:27
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-01-12 12:51
+
+- Thought about trimming the README to match current behavior.

@@ -197,3 +197,7 @@ Working notes, kept roughly daily.
 ## 2026-01-15 19:49
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-01-15 20:40
+
+- Went through browser console warnings on the landing page, mostly harmless.

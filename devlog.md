@@ -233,3 +233,7 @@ Working notes, kept roughly daily.
 ## 2026-01-21 19:38
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-01-21 19:59
+
+- Sketched an idea for rotating two characters instead of one.

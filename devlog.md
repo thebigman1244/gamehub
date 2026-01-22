@@ -229,3 +229,7 @@ Working notes, kept roughly daily.
 ## 2026-01-20 20:32
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-01-21 19:38
+
+- Checked the daily rotation output against yesterday — links held up fine.

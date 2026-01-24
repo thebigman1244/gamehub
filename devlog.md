@@ -241,3 +241,7 @@ Working notes, kept roughly daily.
 ## 2026-01-22 08:38
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-01-23 16:26
+
+- Went through browser console warnings on the landing page, mostly harmless.

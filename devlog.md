@@ -257,3 +257,7 @@ Working notes, kept roughly daily.
 ## 2026-01-24 17:38
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-01-26 13:08
+
+- Played through a handful of the newer entries to check they load.

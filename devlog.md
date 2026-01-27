@@ -277,3 +277,7 @@ Working notes, kept roughly daily.
 ## 2026-01-26 16:45
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-01-27 14:07
+
+- Played through a handful of the newer entries to check they load.

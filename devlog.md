@@ -289,3 +289,7 @@ Working notes, kept roughly daily.
 ## 2026-01-27 16:43
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-01-28 12:59
+
+- Sketched an idea for rotating two characters instead of one.

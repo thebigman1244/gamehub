@@ -305,3 +305,7 @@ Working notes, kept roughly daily.
 ## 2026-01-29 22:28
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-01-29 09:39
+
+- Quick sanity check of the redirect chain, all one hop as intended.

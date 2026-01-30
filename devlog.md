@@ -301,3 +301,7 @@ Working notes, kept roughly daily.
 ## 2026-01-29 21:06
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-01-29 22:28
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

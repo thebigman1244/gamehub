@@ -317,3 +317,7 @@ Working notes, kept roughly daily.
 ## 2026-01-30 17:47
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-01-30 18:11
+
+- Compared load times with the old CNAME setup, roughly the same.

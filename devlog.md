@@ -325,3 +325,7 @@ Working notes, kept roughly daily.
 ## 2026-01-30 18:54
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-01-31 15:00
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

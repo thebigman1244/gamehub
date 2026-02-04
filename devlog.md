@@ -357,3 +357,7 @@ Working notes, kept roughly daily.
 ## 2026-02-03 16:03
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-02-04 15:41
+
+- Notes on keeping the one-character paths from colliding going forward.

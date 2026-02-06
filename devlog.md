@@ -369,3 +369,7 @@ Working notes, kept roughly daily.
 ## 2026-02-05 21:58
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-02-05 23:06
+
+- Notes on keeping the one-character paths from colliding going forward.

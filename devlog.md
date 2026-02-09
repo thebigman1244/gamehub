@@ -385,3 +385,7 @@ Working notes, kept roughly daily.
 ## 2026-02-08 20:03
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-02-08 20:19
+
+- Notes on keeping the one-character paths from colliding going forward.

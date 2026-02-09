@@ -389,3 +389,7 @@ Working notes, kept roughly daily.
 ## 2026-02-08 20:19
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-02-09 10:57
+
+- Thought about trimming the README to match current behavior.

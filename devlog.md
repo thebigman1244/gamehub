@@ -393,3 +393,7 @@ Working notes, kept roughly daily.
 ## 2026-02-09 10:57
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-02-09 11:42
+
+- Thought about trimming the README to match current behavior.

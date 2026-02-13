@@ -405,3 +405,7 @@ Working notes, kept roughly daily.
 ## 2026-02-11 13:09
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-02-13 12:53
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

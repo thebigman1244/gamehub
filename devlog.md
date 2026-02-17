@@ -425,3 +425,7 @@ Working notes, kept roughly daily.
 ## 2026-02-16 15:01
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-02-16 16:30
+
+- Noted a viewport quirk on smaller screens, parking it for now.

@@ -449,3 +449,7 @@ Working notes, kept roughly daily.
 ## 2026-02-18 18:02
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-02-18 19:25
+
+- Logged a false alarm on the fallback page, was a caching thing.

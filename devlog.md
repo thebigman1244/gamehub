@@ -445,3 +445,7 @@ Working notes, kept roughly daily.
 ## 2026-02-17 22:21
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-02-18 18:02
+
+- Went through browser console warnings on the landing page, mostly harmless.

@@ -461,3 +461,7 @@ Working notes, kept roughly daily.
 ## 2026-02-19 15:08
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-02-19 16:19
+
+- Swept the games list for dead links, found a couple to revisit.

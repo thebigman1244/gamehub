@@ -477,3 +477,7 @@ Working notes, kept roughly daily.
 ## 2026-02-22 08:20
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-02-22 09:47
+
+- Checked the daily rotation output against yesterday — links held up fine.

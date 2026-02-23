@@ -493,3 +493,7 @@ Working notes, kept roughly daily.
 ## 2026-02-23 13:30
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-02-23 13:44
+
+- Nothing major today, just verified the seed changes nothing at midnight.

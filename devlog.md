@@ -517,3 +517,7 @@ Working notes, kept roughly daily.
 ## 2026-02-25 16:45
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-02-25 17:11
+
+- Played through a handful of the newer entries to check they load.

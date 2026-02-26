@@ -513,3 +513,7 @@ Working notes, kept roughly daily.
 ## 2026-02-24 23:17
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-02-25 16:45
+
+- Swept the games list for dead links, found a couple to revisit.

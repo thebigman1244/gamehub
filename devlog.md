@@ -541,3 +541,7 @@ Working notes, kept roughly daily.
 ## 2026-02-27 13:07
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-02-27 13:32
+
+- Re-tested the direct launch button after the last content update.

@@ -545,3 +545,7 @@ Working notes, kept roughly daily.
 ## 2026-02-27 13:32
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-03-02 14:19
+
+- Nothing major today, just verified the seed changes nothing at midnight.

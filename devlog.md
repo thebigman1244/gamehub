@@ -549,3 +549,7 @@ Working notes, kept roughly daily.
 ## 2026-03-02 14:19
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-03-03 18:12
+
+- Reviewed the deployment config, no changes needed this week.

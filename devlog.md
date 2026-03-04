@@ -553,3 +553,7 @@ Working notes, kept roughly daily.
 ## 2026-03-03 18:12
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-03-03 18:35
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

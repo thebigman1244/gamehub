@@ -569,3 +569,7 @@ Working notes, kept roughly daily.
 ## 2026-03-04 21:27
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-03-04 22:13
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

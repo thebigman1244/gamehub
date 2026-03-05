@@ -565,3 +565,7 @@ Working notes, kept roughly daily.
 ## 2026-03-04 20:08
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-03-04 21:27
+
+- Went through browser console warnings on the landing page, mostly harmless.

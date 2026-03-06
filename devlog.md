@@ -585,3 +585,7 @@ Working notes, kept roughly daily.
 ## 2026-03-05 21:30
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-03-06 08:29
+
+- Sketched an idea for rotating two characters instead of one.

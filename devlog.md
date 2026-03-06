@@ -581,3 +581,7 @@ Working notes, kept roughly daily.
 ## 2026-03-05 21:12
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-03-05 21:30
+
+- Logged a false alarm on the fallback page, was a caching thing.

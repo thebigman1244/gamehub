@@ -573,3 +573,7 @@ Working notes, kept roughly daily.
 ## 2026-03-04 22:13
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-03-05 20:13
+
+- Sketched an idea for rotating two characters instead of one.

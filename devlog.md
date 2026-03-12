@@ -613,3 +613,7 @@ Working notes, kept roughly daily.
 ## 2026-03-10 17:07
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-03-11 17:10
+
+- Notes on keeping the one-character paths from colliding going forward.

@@ -657,3 +657,7 @@ Working notes, kept roughly daily.
 ## 2026-03-14 15:19
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-03-17 08:08
+
+- Noted a viewport quirk on smaller screens, parking it for now.

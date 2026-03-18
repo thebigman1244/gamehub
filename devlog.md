@@ -669,3 +669,7 @@ Working notes, kept roughly daily.
 ## 2026-03-17 09:24
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-03-18 09:50
+
+- Sketched an idea for rotating two characters instead of one.

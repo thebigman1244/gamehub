@@ -677,3 +677,7 @@ Working notes, kept roughly daily.
 ## 2026-03-18 11:14
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-03-18 12:24
+
+- Re-tested the direct launch button after the last content update.

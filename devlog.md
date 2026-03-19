@@ -681,3 +681,7 @@ Working notes, kept roughly daily.
 ## 2026-03-18 12:24
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-03-19 11:12
+
+- Played through a handful of the newer entries to check they load.

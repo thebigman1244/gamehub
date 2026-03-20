@@ -697,3 +697,7 @@ Working notes, kept roughly daily.
 ## 2026-03-20 12:37
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-03-20 13:31
+
+- Reviewed the deployment config, no changes needed this week.

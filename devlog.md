@@ -705,3 +705,7 @@ Working notes, kept roughly daily.
 ## 2026-03-20 14:43
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-03-23 10:31
+
+- Went through browser console warnings on the landing page, mostly harmless.

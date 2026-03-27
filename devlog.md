@@ -721,3 +721,7 @@ Working notes, kept roughly daily.
 ## 2026-03-24 13:36
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-03-27 12:13
+
+- Quick sanity check of the redirect chain, all one hop as intended.

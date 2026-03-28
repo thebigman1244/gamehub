@@ -725,3 +725,7 @@ Working notes, kept roughly daily.
 ## 2026-03-27 12:13
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-03-28 12:02
+
+- Reviewed the deployment config, no changes needed this week.

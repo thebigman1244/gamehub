@@ -733,3 +733,7 @@ Working notes, kept roughly daily.
 ## 2026-03-28 12:17
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-03-29 18:51
+
+- Played through a handful of the newer entries to check they load.

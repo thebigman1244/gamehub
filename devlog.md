@@ -753,3 +753,7 @@ Working notes, kept roughly daily.
 ## 2026-03-31 19:58
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-03-31 20:36
+
+- Re-tested the direct launch button after the last content update.

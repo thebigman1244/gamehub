@@ -757,3 +757,7 @@ Working notes, kept roughly daily.
 ## 2026-03-31 20:36
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-03-31 22:07
+
+- Noted a viewport quirk on smaller screens, parking it for now.

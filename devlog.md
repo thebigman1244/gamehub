@@ -769,3 +769,7 @@ Working notes, kept roughly daily.
 ## 2026-04-03 21:13
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-04-03 21:29
+
+- Swept the games list for dead links, found a couple to revisit.

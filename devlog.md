@@ -813,3 +813,7 @@ Working notes, kept roughly daily.
 ## 2026-04-08 20:14
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-04-08 20:45
+
+- Compared load times with the old CNAME setup, roughly the same.

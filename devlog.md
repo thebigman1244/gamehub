@@ -817,3 +817,7 @@ Working notes, kept roughly daily.
 ## 2026-04-08 20:45
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-04-10 17:10
+
+- Thought about trimming the README to match current behavior.

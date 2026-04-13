@@ -841,3 +841,7 @@ Working notes, kept roughly daily.
 ## 2026-04-12 17:56
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-04-13 10:39
+
+- Swept the games list for dead links, found a couple to revisit.

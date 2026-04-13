@@ -845,3 +845,7 @@ Working notes, kept roughly daily.
 ## 2026-04-13 10:39
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-04-13 11:01
+
+- Logged a false alarm on the fallback page, was a caching thing.

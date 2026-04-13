@@ -849,3 +849,7 @@ Working notes, kept roughly daily.
 ## 2026-04-13 11:01
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-04-13 12:19
+
+- Played through a handful of the newer entries to check they load.

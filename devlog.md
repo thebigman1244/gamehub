@@ -873,3 +873,7 @@ Working notes, kept roughly daily.
 ## 2026-04-17 15:33
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-04-17 16:17
+
+- Went through browser console warnings on the landing page, mostly harmless.

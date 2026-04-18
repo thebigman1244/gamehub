@@ -881,3 +881,7 @@ Working notes, kept roughly daily.
 ## 2026-04-17 16:55
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-04-18 09:35
+
+- Cleaned up leftover notes from the last testing round.

@@ -893,3 +893,7 @@ Working notes, kept roughly daily.
 ## 2026-04-18 11:06
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-04-20 13:14
+
+- Swept the games list for dead links, found a couple to revisit.

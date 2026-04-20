@@ -897,3 +897,7 @@ Working notes, kept roughly daily.
 ## 2026-04-20 13:14
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-04-20 14:30
+
+- Reviewed the deployment config, no changes needed this week.

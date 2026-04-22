@@ -909,3 +909,7 @@ Working notes, kept roughly daily.
 ## 2026-04-22 13:30
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-04-22 14:42
+
+- Cleaned up leftover notes from the last testing round.

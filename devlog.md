@@ -921,3 +921,7 @@ Working notes, kept roughly daily.
 ## 2026-04-23 20:36
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-04-23 21:02
+
+- Cleaned up leftover notes from the last testing round.

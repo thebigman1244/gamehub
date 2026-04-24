@@ -925,3 +925,7 @@ Working notes, kept roughly daily.
 ## 2026-04-23 21:02
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-04-24 13:23
+
+- Sketched an idea for rotating two characters instead of one.

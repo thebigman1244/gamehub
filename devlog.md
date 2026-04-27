@@ -929,3 +929,7 @@ Working notes, kept roughly daily.
 ## 2026-04-24 13:23
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-04-27 14:25
+
+- Noted a viewport quirk on smaller screens, parking it for now.

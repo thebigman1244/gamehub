@@ -937,3 +937,7 @@ Working notes, kept roughly daily.
 ## 2026-04-28 14:07
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-04-28 14:33
+
+- Compared load times with the old CNAME setup, roughly the same.

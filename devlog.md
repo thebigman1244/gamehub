@@ -949,3 +949,7 @@ Working notes, kept roughly daily.
 ## 2026-04-29 20:16
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-04-29 21:19
+
+- Quick sanity check of the redirect chain, all one hop as intended.

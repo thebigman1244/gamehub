@@ -953,3 +953,7 @@ Working notes, kept roughly daily.
 ## 2026-04-29 21:19
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-04-29 22:32
+
+- Compared load times with the old CNAME setup, roughly the same.

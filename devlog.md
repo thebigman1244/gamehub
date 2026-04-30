@@ -945,3 +945,7 @@ Working notes, kept roughly daily.
 ## 2026-04-29 19:59
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-04-29 20:16
+
+- Noted a viewport quirk on smaller screens, parking it for now.

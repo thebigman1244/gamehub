@@ -941,3 +941,7 @@ Working notes, kept roughly daily.
 ## 2026-04-28 14:33
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-04-29 19:59
+
+- Notes on keeping the one-character paths from colliding going forward.

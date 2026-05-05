@@ -973,3 +973,7 @@ Working notes, kept roughly daily.
 ## 2026-05-04 16:38
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-05-05 12:14
+
+- Verified the letter/number pool still generates 365 unique daily paths.

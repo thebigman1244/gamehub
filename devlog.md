@@ -1005,3 +1005,7 @@ Working notes, kept roughly daily.
 ## 2026-05-07 21:33
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-05-08 16:41
+
+- Nothing major today, just verified the seed changes nothing at midnight.

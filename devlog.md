@@ -993,3 +993,7 @@ Working notes, kept roughly daily.
 ## 2026-05-06 19:16
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-05-07 19:58
+
+- Played through a handful of the newer entries to check they load.

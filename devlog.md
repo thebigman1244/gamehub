@@ -1001,3 +1001,7 @@ Working notes, kept roughly daily.
 ## 2026-05-07 20:55
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-05-07 21:33
+
+- Quick sanity check of the redirect chain, all one hop as intended.

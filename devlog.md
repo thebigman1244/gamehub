@@ -1013,3 +1013,7 @@ Working notes, kept roughly daily.
 ## 2026-05-08 18:05
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-05-11 19:46
+
+- Cleaned up leftover notes from the last testing round.

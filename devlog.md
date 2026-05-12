@@ -1025,3 +1025,7 @@ Working notes, kept roughly daily.
 ## 2026-05-11 20:32
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-05-11 20:43
+
+- Logged a false alarm on the fallback page, was a caching thing.

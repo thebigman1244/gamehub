@@ -1033,3 +1033,7 @@ Working notes, kept roughly daily.
 ## 2026-05-12 21:09
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-05-12 21:31
+
+- Re-tested the direct launch button after the last content update.

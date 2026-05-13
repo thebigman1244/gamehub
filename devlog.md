@@ -1037,3 +1037,7 @@ Working notes, kept roughly daily.
 ## 2026-05-12 21:31
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-05-13 14:24
+
+- Quick sanity check of the redirect chain, all one hop as intended.

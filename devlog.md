@@ -1045,3 +1045,7 @@ Working notes, kept roughly daily.
 ## 2026-05-13 15:45
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-05-13 17:02
+
+- Swept the games list for dead links, found a couple to revisit.

@@ -1053,3 +1053,7 @@ Working notes, kept roughly daily.
 ## 2026-05-14 18:45
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-05-14 20:11
+
+- Played through a handful of the newer entries to check they load.

@@ -1065,3 +1065,7 @@ Working notes, kept roughly daily.
 ## 2026-05-15 14:45
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-05-15 16:05
+
+- Reviewed the deployment config, no changes needed this week.

@@ -1073,3 +1073,7 @@ Working notes, kept roughly daily.
 ## 2026-05-17 11:08
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-05-18 19:18
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

@@ -1093,3 +1093,7 @@ Working notes, kept roughly daily.
 ## 2026-05-19 19:33
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-05-21 18:48
+
+- Cleaned up leftover notes from the last testing round.

@@ -1105,3 +1105,7 @@ Working notes, kept roughly daily.
 ## 2026-05-22 21:10
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-05-22 22:21
+
+- Reviewed the deployment config, no changes needed this week.

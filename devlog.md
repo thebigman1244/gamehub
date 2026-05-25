@@ -1109,3 +1109,7 @@ Working notes, kept roughly daily.
 ## 2026-05-22 22:21
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-05-25 12:48
+
+- Checked the daily rotation output against yesterday — links held up fine.

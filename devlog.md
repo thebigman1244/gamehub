@@ -1125,3 +1125,7 @@ Working notes, kept roughly daily.
 ## 2026-05-27 12:15
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-05-27 12:54
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

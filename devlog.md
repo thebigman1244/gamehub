@@ -1121,3 +1121,7 @@ Working notes, kept roughly daily.
 ## 2026-05-26 12:23
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-05-27 12:15
+
+- Re-tested the direct launch button after the last content update.

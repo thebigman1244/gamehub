@@ -1157,3 +1157,7 @@ Working notes, kept roughly daily.
 ## 2026-06-01 13:06
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-06-01 14:29
+
+- Cleaned up leftover notes from the last testing round.

@@ -1193,3 +1193,7 @@ Working notes, kept roughly daily.
 ## 2026-06-06 20:39
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-06-06 21:36
+
+- Swept the games list for dead links, found a couple to revisit.

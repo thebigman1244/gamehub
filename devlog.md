@@ -1209,3 +1209,7 @@ Working notes, kept roughly daily.
 ## 2026-06-07 20:54
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-06-08 15:00
+
+- Noted a viewport quirk on smaller screens, parking it for now.

@@ -1197,3 +1197,7 @@ Working notes, kept roughly daily.
 ## 2026-06-06 21:36
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-06-07 19:35
+
+- Sketched an idea for rotating two characters instead of one.

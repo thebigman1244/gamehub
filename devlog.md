@@ -1205,3 +1205,7 @@ Working notes, kept roughly daily.
 ## 2026-06-07 20:22
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-06-07 20:54
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

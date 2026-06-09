@@ -1217,3 +1217,7 @@ Working notes, kept roughly daily.
 ## 2026-06-08 16:20
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-06-08 17:44
+
+- Re-tested the direct launch button after the last content update.

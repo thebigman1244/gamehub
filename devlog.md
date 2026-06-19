@@ -1289,3 +1289,7 @@ Working notes, kept roughly daily.
 ## 2026-06-19 12:23
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-06-19 13:54
+
+- Quick sanity check of the redirect chain, all one hop as intended.

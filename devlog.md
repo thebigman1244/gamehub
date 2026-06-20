@@ -1293,3 +1293,7 @@ Working notes, kept roughly daily.
 ## 2026-06-19 13:54
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-06-20 15:57
+
+- Sketched an idea for rotating two characters instead of one.

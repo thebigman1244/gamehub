@@ -1317,3 +1317,7 @@ Working notes, kept roughly daily.
 ## 2026-06-22 18:48
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-06-22 20:27
+
+- Noted a viewport quirk on smaller screens, parking it for now.

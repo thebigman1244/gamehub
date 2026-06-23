@@ -1309,3 +1309,7 @@ Working notes, kept roughly daily.
 ## 2026-06-21 20:44
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-06-22 17:40
+
+- Compared load times with the old CNAME setup, roughly the same.

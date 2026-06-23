@@ -1313,3 +1313,7 @@ Working notes, kept roughly daily.
 ## 2026-06-22 17:40
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-06-22 18:48
+
+- Sketched an idea for rotating two characters instead of one.

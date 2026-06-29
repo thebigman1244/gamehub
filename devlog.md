@@ -1361,3 +1361,7 @@ Working notes, kept roughly daily.
 ## 2026-06-28 11:14
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-06-29 14:44
+
+- Compared load times with the old CNAME setup, roughly the same.

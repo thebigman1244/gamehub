@@ -1381,3 +1381,7 @@ Working notes, kept roughly daily.
 ## 2026-07-01 18:18
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-07-01 18:59
+
+- Compared load times with the old CNAME setup, roughly the same.

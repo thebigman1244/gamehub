@@ -1385,3 +1385,7 @@ Working notes, kept roughly daily.
 ## 2026-07-01 18:59
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-07-02 11:16
+
+- Noted a viewport quirk on smaller screens, parking it for now.

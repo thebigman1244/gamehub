@@ -1413,3 +1413,7 @@ Working notes, kept roughly daily.
 ## 2026-07-08 10:31
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-07-08 11:25
+
+- Reviewed the deployment config, no changes needed this week.

@@ -1421,3 +1421,7 @@ Working notes, kept roughly daily.
 ## 2026-07-10 18:08
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-07-10 19:01
+
+- Compared load times with the old CNAME setup, roughly the same.

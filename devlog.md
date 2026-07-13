@@ -1433,3 +1433,7 @@ Working notes, kept roughly daily.
 ## 2026-07-11 11:41
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-07-13 12:14
+
+- Re-tested the direct launch button after the last content update.

@@ -1441,3 +1441,7 @@ Working notes, kept roughly daily.
 ## 2026-07-14 20:55
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-07-14 22:22
+
+- Went through browser console warnings on the landing page, mostly harmless.

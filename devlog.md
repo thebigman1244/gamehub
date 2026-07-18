@@ -1469,3 +1469,7 @@ Working notes, kept roughly daily.
 ## 2026-07-17 19:59
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-07-17 21:29
+
+- Checked the daily rotation output against yesterday — links held up fine.

@@ -1461,3 +1461,7 @@ Working notes, kept roughly daily.
 ## 2026-07-16 21:59
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-07-17 18:52
+
+- Nothing major today, just verified the seed changes nothing at midnight.

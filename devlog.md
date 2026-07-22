@@ -1509,3 +1509,7 @@ Working notes, kept roughly daily.
 ## 2026-07-22 12:02
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-07-22 13:20
+
+- Went through browser console warnings on the landing page, mostly harmless.

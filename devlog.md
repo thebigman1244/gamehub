@@ -1505,3 +1505,7 @@ Working notes, kept roughly daily.
 ## 2026-07-22 10:30
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-07-22 12:02
+
+- Notes on keeping the one-character paths from colliding going forward.

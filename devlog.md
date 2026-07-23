@@ -1513,3 +1513,7 @@ Working notes, kept roughly daily.
 ## 2026-07-22 13:20
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-07-23 16:06
+
+- Went through browser console warnings on the landing page, mostly harmless.

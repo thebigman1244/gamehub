@@ -1517,3 +1517,7 @@ Working notes, kept roughly daily.
 ## 2026-07-23 16:06
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-07-24 11:16
+
+- Reviewed the deployment config, no changes needed this week.

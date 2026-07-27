@@ -1529,3 +1529,7 @@ Working notes, kept roughly daily.
 ## 2026-07-24 12:25
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-07-26 17:59
+
+- Sketched an idea for rotating two characters instead of one.

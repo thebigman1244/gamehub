@@ -1533,3 +1533,7 @@ Working notes, kept roughly daily.
 ## 2026-07-26 17:59
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-07-27 19:46
+
+- Compared load times with the old CNAME setup, roughly the same.

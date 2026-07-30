@@ -1565,3 +1565,7 @@ Working notes, kept roughly daily.
 ## 2026-07-29 16:34
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-07-30 08:22
+
+- Compared load times with the old CNAME setup, roughly the same.

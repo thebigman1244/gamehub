@@ -1609,3 +1609,7 @@ Working notes, kept roughly daily.
 ## 2026-08-04 08:37
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-08-05 10:38
+
+- Re-tested the direct launch button after the last content update.

@@ -1613,3 +1613,7 @@ Working notes, kept roughly daily.
 ## 2026-08-05 10:38
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-08-05 10:55
+
+- Checked the daily rotation output against yesterday — links held up fine.

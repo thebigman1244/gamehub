@@ -1633,3 +1633,7 @@ Working notes, kept roughly daily.
 ## 2026-08-06 20:07
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-08-07 09:59
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

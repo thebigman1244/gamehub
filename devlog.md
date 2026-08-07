@@ -1641,3 +1641,7 @@ Working notes, kept roughly daily.
 ## 2026-08-07 10:54
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-08-07 11:37
+
+- Notes on keeping the one-character paths from colliding going forward.

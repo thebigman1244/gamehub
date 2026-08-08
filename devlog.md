@@ -1661,3 +1661,7 @@ Working notes, kept roughly daily.
 ## 2026-08-08 10:07
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-08-08 11:31
+
+- Reviewed the deployment config, no changes needed this week.

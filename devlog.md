@@ -1677,3 +1677,7 @@ Working notes, kept roughly daily.
 ## 2026-08-11 10:00
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-08-11 10:49
+
+- Re-tested the direct launch button after the last content update.

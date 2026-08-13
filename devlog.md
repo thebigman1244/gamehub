@@ -1685,3 +1685,7 @@ Working notes, kept roughly daily.
 ## 2026-08-12 19:33
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-08-12 20:34
+
+- Re-tested the direct launch button after the last content update.

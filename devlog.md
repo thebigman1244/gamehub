@@ -1693,3 +1693,7 @@ Working notes, kept roughly daily.
 ## 2026-08-12 21:38
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-08-13 20:46
+
+- Noted a viewport quirk on smaller screens, parking it for now.

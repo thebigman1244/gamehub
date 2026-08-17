@@ -1705,3 +1705,7 @@ Working notes, kept roughly daily.
 ## 2026-08-13 22:35
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-08-17 16:34
+
+- Checked the daily rotation output against yesterday — links held up fine.

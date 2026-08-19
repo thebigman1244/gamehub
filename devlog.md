@@ -1713,3 +1713,7 @@ Working notes, kept roughly daily.
 ## 2026-08-17 17:54
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-08-19 16:33
+
+- Played through a handful of the newer entries to check they load.

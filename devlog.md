@@ -1721,3 +1721,7 @@ Working notes, kept roughly daily.
 ## 2026-08-19 17:48
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-08-21 14:11
+
+- Quick sanity check of the redirect chain, all one hop as intended.

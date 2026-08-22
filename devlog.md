@@ -1733,3 +1733,7 @@ Working notes, kept roughly daily.
 ## 2026-08-22 09:00
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-08-22 10:27
+
+- Swept the games list for dead links, found a couple to revisit.

@@ -1745,3 +1745,7 @@ Working notes, kept roughly daily.
 ## 2026-08-22 12:58
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-08-24 08:58
+
+- Cleaned up leftover notes from the last testing round.

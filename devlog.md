@@ -1749,3 +1749,7 @@ Working notes, kept roughly daily.
 ## 2026-08-24 08:58
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-08-24 09:08
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

@@ -1753,3 +1753,7 @@ Working notes, kept roughly daily.
 ## 2026-08-24 09:08
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-08-25 18:23
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

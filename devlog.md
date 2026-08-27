@@ -1777,3 +1777,7 @@ Working notes, kept roughly daily.
 ## 2026-08-27 15:39
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-08-27 15:51
+
+- Sketched an idea for rotating two characters instead of one.

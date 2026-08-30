@@ -1793,3 +1793,7 @@ Working notes, kept roughly daily.
 ## 2026-08-28 16:33
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-08-30 14:04
+
+- Logged a false alarm on the fallback page, was a caching thing.

@@ -1797,3 +1797,7 @@ Working notes, kept roughly daily.
 ## 2026-08-30 14:04
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-08-31 17:14
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

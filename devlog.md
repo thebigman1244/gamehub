@@ -1809,3 +1809,7 @@ Working notes, kept roughly daily.
 ## 2026-08-31 20:09
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-09-01 19:33
+
+- Went through browser console warnings on the landing page, mostly harmless.

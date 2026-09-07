@@ -1841,3 +1841,7 @@ Working notes, kept roughly daily.
 ## 2026-09-04 11:51
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-09-07 13:16
+
+- Checked the daily rotation output against yesterday — links held up fine.

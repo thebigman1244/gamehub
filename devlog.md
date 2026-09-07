@@ -1845,3 +1845,7 @@ Working notes, kept roughly daily.
 ## 2026-09-07 13:16
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-09-07 14:02
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

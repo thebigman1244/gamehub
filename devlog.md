@@ -1861,3 +1861,7 @@ Working notes, kept roughly daily.
 ## 2026-09-07 17:12
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-09-08 08:20
+
+- Notes on keeping the one-character paths from colliding going forward.

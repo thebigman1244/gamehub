@@ -1869,3 +1869,7 @@ Working notes, kept roughly daily.
 ## 2026-09-08 09:05
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-09-09 11:21
+
+- Re-tested the direct launch button after the last content update.

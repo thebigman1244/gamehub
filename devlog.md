@@ -1881,3 +1881,7 @@ Working notes, kept roughly daily.
 ## 2026-09-09 14:27
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-09-10 13:12
+
+- Verified the letter/number pool still generates 365 unique daily paths.

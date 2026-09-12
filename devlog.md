@@ -1897,3 +1897,7 @@ Working notes, kept roughly daily.
 ## 2026-09-11 19:41
 
 - Reviewed the deployment config, no changes needed this week.
+
+## 2026-09-11 20:51
+
+- Sketched an idea for rotating two characters instead of one.

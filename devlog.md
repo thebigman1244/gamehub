@@ -1909,3 +1909,7 @@ Working notes, kept roughly daily.
 ## 2026-09-13 11:31
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-09-13 12:23
+
+- Logged a false alarm on the fallback page, was a caching thing.

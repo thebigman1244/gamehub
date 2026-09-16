@@ -1925,3 +1925,7 @@ Working notes, kept roughly daily.
 ## 2026-09-15 18:56
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-09-15 20:02
+
+- Nothing major today, just verified the seed changes nothing at midnight.

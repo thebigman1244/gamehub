@@ -1941,3 +1941,7 @@ Working notes, kept roughly daily.
 ## 2026-09-17 19:01
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-09-17 19:27
+
+- Checked the daily rotation output against yesterday — links held up fine.

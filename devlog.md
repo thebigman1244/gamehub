@@ -1961,3 +1961,7 @@ Working notes, kept roughly daily.
 ## 2026-09-19 12:00
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-09-19 12:25
+
+- Compared load times with the old CNAME setup, roughly the same.

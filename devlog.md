@@ -1957,3 +1957,7 @@ Working notes, kept roughly daily.
 ## 2026-09-18 09:36
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-09-19 12:00
+
+- Swept the games list for dead links, found a couple to revisit.

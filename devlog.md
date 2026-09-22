@@ -1965,3 +1965,7 @@ Working notes, kept roughly daily.
 ## 2026-09-19 12:25
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-09-22 16:50
+
+- Went through browser console warnings on the landing page, mostly harmless.

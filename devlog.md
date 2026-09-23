@@ -1977,3 +1977,7 @@ Working notes, kept roughly daily.
 ## 2026-09-22 19:04
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-09-22 20:01
+
+- Re-tested the direct launch button after the last content update.

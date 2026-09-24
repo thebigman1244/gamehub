@@ -1985,3 +1985,7 @@ Working notes, kept roughly daily.
 ## 2026-09-23 18:15
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-09-24 10:04
+
+- Compared load times with the old CNAME setup, roughly the same.

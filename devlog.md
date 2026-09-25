@@ -2001,3 +2001,7 @@ Working notes, kept roughly daily.
 ## 2026-09-25 13:31
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-09-25 14:48
+
+- Played through a handful of the newer entries to check they load.

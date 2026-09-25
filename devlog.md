@@ -1993,3 +1993,7 @@ Working notes, kept roughly daily.
 ## 2026-09-24 11:43
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-09-25 13:15
+
+- Re-tested the direct launch button after the last content update.

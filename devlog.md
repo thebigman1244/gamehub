@@ -2009,3 +2009,7 @@ Working notes, kept roughly daily.
 ## 2026-09-27 21:36
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-09-28 11:02
+
+- Quick sanity check of the redirect chain, all one hop as intended.

@@ -2005,3 +2005,7 @@ Working notes, kept roughly daily.
 ## 2026-09-25 14:48
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-09-27 21:36
+
+- Quick sanity check of the redirect chain, all one hop as intended.

@@ -2025,3 +2025,7 @@ Working notes, kept roughly daily.
 ## 2026-09-29 18:46
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-09-29 20:02
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

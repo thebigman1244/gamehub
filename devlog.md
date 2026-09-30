@@ -2029,3 +2029,7 @@ Working notes, kept roughly daily.
 ## 2026-09-29 20:02
 
 - Looked over the 404 fallback flow on mobile; button placement still feels off.
+
+## 2026-09-30 08:54
+
+- Compared load times with the old CNAME setup, roughly the same.

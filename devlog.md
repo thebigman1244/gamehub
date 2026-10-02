@@ -2061,3 +2061,7 @@ Working notes, kept roughly daily.
 ## 2026-10-02 12:56
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-10-02 13:14
+
+- Swept the games list for dead links, found a couple to revisit.

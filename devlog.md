@@ -2053,3 +2053,7 @@ Working notes, kept roughly daily.
 ## 2026-10-02 10:09
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-10-02 11:42
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

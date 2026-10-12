@@ -2097,3 +2097,7 @@ Working notes, kept roughly daily.
 ## 2026-10-09 11:29
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-10-12 16:58
+
+- Compared load times with the old CNAME setup, roughly the same.

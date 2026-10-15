@@ -2113,3 +2113,7 @@ Working notes, kept roughly daily.
 ## 2026-10-15 14:29
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-10-15 15:25
+
+- Played through a handful of the newer entries to check they load.

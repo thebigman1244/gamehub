@@ -2141,3 +2141,7 @@ Working notes, kept roughly daily.
 ## 2026-10-21 13:08
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-10-21 13:43
+
+- Swept the games list for dead links, found a couple to revisit.

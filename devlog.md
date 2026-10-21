@@ -2137,3 +2137,7 @@ Working notes, kept roughly daily.
 ## 2026-10-20 20:40
 
 - Cleaned up leftover notes from the last testing round.
+
+## 2026-10-21 13:08
+
+- Thought about trimming the README to match current behavior.

@@ -2153,3 +2153,7 @@ Working notes, kept roughly daily.
 ## 2026-10-22 19:13
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-10-23 16:58
+
+- Noted a viewport quirk on smaller screens, parking it for now.

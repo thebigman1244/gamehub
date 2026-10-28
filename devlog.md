@@ -2181,3 +2181,7 @@ Working notes, kept roughly daily.
 ## 2026-10-26 15:10
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-10-28 09:47
+
+- Cleaned up leftover notes from the last testing round.

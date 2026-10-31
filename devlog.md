@@ -2213,3 +2213,7 @@ Working notes, kept roughly daily.
 ## 2026-10-30 16:12
 
 - Tested a fresh deploy on Render, cold start was slower than last week.
+
+## 2026-10-30 17:24
+
+- Compared load times with the old CNAME setup, roughly the same.

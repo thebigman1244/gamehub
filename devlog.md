@@ -2237,3 +2237,7 @@ Working notes, kept roughly daily.
 ## 2026-11-02 21:03
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-11-02 22:42
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

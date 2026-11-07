@@ -2269,3 +2269,7 @@ Working notes, kept roughly daily.
 ## 2026-11-07 10:37
 
 - Quick sanity check of the redirect chain, all one hop as intended.
+
+## 2026-11-07 11:27
+
+- Compared load times with the old CNAME setup, roughly the same.

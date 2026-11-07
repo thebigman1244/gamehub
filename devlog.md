@@ -2265,3 +2265,7 @@ Working notes, kept roughly daily.
 ## 2026-11-07 09:12
 
 - Logged a false alarm on the fallback page, was a caching thing.
+
+## 2026-11-07 10:37
+
+- Quick sanity check of the redirect chain, all one hop as intended.

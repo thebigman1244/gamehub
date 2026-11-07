@@ -2261,3 +2261,7 @@ Working notes, kept roughly daily.
 ## 2026-11-06 10:29
 
 - Verified the letter/number pool still generates 365 unique daily paths.
+
+## 2026-11-07 09:12
+
+- Logged a false alarm on the fallback page, was a caching thing.

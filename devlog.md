@@ -2281,3 +2281,7 @@ Working notes, kept roughly daily.
 ## 2026-11-09 10:02
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-11-09 11:19
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

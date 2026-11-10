@@ -2289,3 +2289,7 @@ Working notes, kept roughly daily.
 ## 2026-11-10 08:02
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-11-10 08:25
+
+- Quick sanity check of the redirect chain, all one hop as intended.

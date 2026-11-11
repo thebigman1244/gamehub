@@ -2301,3 +2301,7 @@ Working notes, kept roughly daily.
 ## 2026-11-11 11:35
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-11-11 11:54
+
+- Tested a fresh deploy on Render, cold start was slower than last week.

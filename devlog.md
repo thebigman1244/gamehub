@@ -2297,3 +2297,7 @@ Working notes, kept roughly daily.
 ## 2026-11-10 09:45
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-11-11 11:35
+
+- Checked the daily rotation output against yesterday — links held up fine.

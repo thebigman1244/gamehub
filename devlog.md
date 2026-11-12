@@ -2313,3 +2313,7 @@ Working notes, kept roughly daily.
 ## 2026-11-12 10:13
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-11-12 11:03
+
+- Went through browser console warnings on the landing page, mostly harmless.

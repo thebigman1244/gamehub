@@ -2333,3 +2333,7 @@ Working notes, kept roughly daily.
 ## 2026-11-16 08:04
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-11-16 09:41
+
+- Nothing major today, just verified the seed changes nothing at midnight.

@@ -2329,3 +2329,7 @@ Working notes, kept roughly daily.
 ## 2026-11-14 21:50
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-11-16 08:04
+
+- Played through a handful of the newer entries to check they load.

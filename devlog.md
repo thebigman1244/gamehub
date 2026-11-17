@@ -2341,3 +2341,7 @@ Working notes, kept roughly daily.
 ## 2026-11-17 12:38
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-11-17 13:11
+
+- Looked over the 404 fallback flow on mobile; button placement still feels off.

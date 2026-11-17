@@ -2337,3 +2337,7 @@ Working notes, kept roughly daily.
 ## 2026-11-16 09:41
 
 - Nothing major today, just verified the seed changes nothing at midnight.
+
+## 2026-11-17 12:38
+
+- Sketched an idea for rotating two characters instead of one.

@@ -2353,3 +2353,7 @@ Working notes, kept roughly daily.
 ## 2026-11-18 17:16
 
 - Swept the games list for dead links, found a couple to revisit.
+
+## 2026-11-18 17:41
+
+- Reviewed the deployment config, no changes needed this week.

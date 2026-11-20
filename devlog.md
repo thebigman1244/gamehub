@@ -2361,3 +2361,7 @@ Working notes, kept roughly daily.
 ## 2026-11-19 19:24
 
 - Sketched an idea for rotating two characters instead of one.
+
+## 2026-11-19 20:57
+
+- Went through browser console warnings on the landing page, mostly harmless.

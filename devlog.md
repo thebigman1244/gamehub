@@ -2365,3 +2365,7 @@ Working notes, kept roughly daily.
 ## 2026-11-19 20:57
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-11-19 22:02
+
+- Notes on keeping the one-character paths from colliding going forward.

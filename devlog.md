@@ -2385,3 +2385,7 @@ Working notes, kept roughly daily.
 ## 2026-11-22 20:33
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-11-23 12:36
+
+- Went through browser console warnings on the landing page, mostly harmless.

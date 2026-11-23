@@ -2377,3 +2377,7 @@ Working notes, kept roughly daily.
 ## 2026-11-21 10:05
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-11-22 19:42
+
+- Logged a false alarm on the fallback page, was a caching thing.

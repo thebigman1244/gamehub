@@ -2389,3 +2389,7 @@ Working notes, kept roughly daily.
 ## 2026-11-23 12:36
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-11-23 12:52
+
+- Thought about trimming the README to match current behavior.

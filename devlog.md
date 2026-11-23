@@ -2397,3 +2397,7 @@ Working notes, kept roughly daily.
 ## 2026-11-23 13:49
 
 - Went through browser console warnings on the landing page, mostly harmless.
+
+## 2026-11-23 14:35
+
+- Cleaned up leftover notes from the last testing round.

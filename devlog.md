@@ -2413,3 +2413,7 @@ Working notes, kept roughly daily.
 ## 2026-11-24 10:23
 
 - Re-tested the direct launch button after the last content update.
+
+## 2026-11-24 11:37
+
+- Quick sanity check of the redirect chain, all one hop as intended.

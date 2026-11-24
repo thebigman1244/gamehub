@@ -2409,3 +2409,7 @@ Working notes, kept roughly daily.
 ## 2026-11-24 08:54
 
 - Played through a handful of the newer entries to check they load.
+
+## 2026-11-24 10:23
+
+- Re-tested the direct launch button after the last content update.

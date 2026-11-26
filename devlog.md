@@ -2421,3 +2421,7 @@ Working notes, kept roughly daily.
 ## 2026-11-25 16:31
 
 - Notes on keeping the one-character paths from colliding going forward.
+
+## 2026-11-25 17:27
+
+- Reviewed the deployment config, no changes needed this week.

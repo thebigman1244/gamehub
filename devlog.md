@@ -2457,3 +2457,7 @@ Working notes, kept roughly daily.
 ## 2026-11-29 13:07
 
 - Checked the daily rotation output against yesterday — links held up fine.
+
+## 2026-11-30 13:07
+
+- Swept the games list for dead links, found a couple to revisit.

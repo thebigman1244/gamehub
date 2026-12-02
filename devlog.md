@@ -2477,3 +2477,7 @@ Working notes, kept roughly daily.
 ## 2026-12-02 10:17
 
 - Compared load times with the old CNAME setup, roughly the same.
+
+## 2026-12-02 10:39
+
+- Sketched an idea for rotating two characters instead of one.

@@ -2505,3 +2505,7 @@ Working notes, kept roughly daily.
 ## 2026-12-04 22:08
 
 - Noted a viewport quirk on smaller screens, parking it for now.
+
+## 2026-12-04 23:22
+
+- Thought about trimming the README to match current behavior.

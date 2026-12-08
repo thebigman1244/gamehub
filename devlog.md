@@ -2509,3 +2509,7 @@ Working notes, kept roughly daily.
 ## 2026-12-04 23:22
 
 - Thought about trimming the README to match current behavior.
+
+## 2026-12-07 20:28
+
+- Tested a fresh deploy on Render, cold start was slower than last week.
